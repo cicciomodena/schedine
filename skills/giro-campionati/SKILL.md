@@ -9,8 +9,13 @@ Giocata diversa dal "raddoppio pesante": tante partite su più campionati nella 
 
 ## Prima di tutto: singole o multipla?
 Chiedi a Francesco come la gioca, perché cambia la selezione:
-- **Multipla:** ogni gamba deve essere la più solida possibile (quota per gamba 1.30–1.65). Meno gambe = più possibilità: proponi una versione "corta" con le 5-6 gambe migliori accanto a quella lunga, Le gambe che giudichi fragili NON entrano nella schedina consigliata: toglile tu, non lasciarle a Francesco come "da togliere per prime". In multipla consiglia al massimo 6-8 gambe: con 12-15 gambe basta una partita storta (12/12: 7 su 15; 13/12: persa alla prima partita). Su una multipla pesante Francesco non mette più di 10 €.
+- **Multipla:** ogni gamba deve essere la più solida possibile (quota per gamba 1.30–1.65). Consiglia direttamente una sola schedina da massimo 6 gambe (meglio 3-5 forti). Le gambe che giudichi fragili NON entrano nella schedina consigliata: toglile tu, non lasciarle a Francesco come "da togliere per prime". In multipla consiglia al massimo 6-8 gambe: con 12-15 gambe basta una partita storta (12/12: 7 su 15; 13/12: persa alla prima partita). Su una multipla pesante Francesco non mette più di 10 €.
 - **Singole:** quota per singola 1.60–2.20, puntata uguale, mai legarle.
+
+Se Francesco non dice come la gioca, di default è una multipla con puntata piccola: non chiederlo, scrivi in cima quale lettura hai preso.
+
+## Campionati
+La Serie A la gioca a parte in singola: escludila dal giro. Vanno bene Premier, Liga, Bundesliga, Ligue 1, Serie B, Eredivisie, Belgio (dati completi), Serie C (dati parziali, verifica partita per partita), coppe europee. Serie D: niente dati sui cartellini.
 
 ## Regole del giro
 - **Fino a** 3 partite per campionato, MAI obbligatorie. Se un campionato non ha niente di solido, 0. Meglio 7 gambe forti che 15 forzate.
@@ -27,7 +32,9 @@ Prima scelta, il **volume della squadra dominante**: gol squadra della favorita,
 - **Over cartellini:** l'arbitro severo non basta. Servono anche i gialli presi di media dalle due squadre (somma vicina o sopra la linea) e una partita tesa.
 - **Under corner:** fragile, basta che una squadra vada sotto e attacchi.
 - **Segno secco o doppia chance della squadra di casa:** solo se lo squilibrio si vede anche in xG e tiri delle ultime partite, non solo nei gol fatti/subiti. Squadra senza vittorie da 3+ partite = niente segno secco, anche se le medie stagionali sono buone (Atlético 13/12: 63% possesso, 0.56 xG, 2-2).
-- **Assenze pesanti:** se mancano 2+ giocatori offensivi chiave (es. Bayern senza Kane, Olise, Kimmich), le medie di volume della stagione (tiri, corner, possesso) non valgono: niente giocate sul dominio di quella squadra.
+- **Assenze pesanti:** se mancano 2+ giocatori offensivi chiave (es. Bayern senza Kane, Olise, Kimmich), le medie di volume della stagione (tiri, corner, possesso) non valgono: niente giocate sul dominio di quella squadra. Vale anche per la Juve del 14/12 (senza Yildiz, Kolo Muani, Thuram, Locatelli). Ricontrolla le formazioni ufficiali (~1h prima) e togli le gambe colpite prima che Francesco giochi.
+- **Quote troppo basse:** se il segno della favorita è sotto 1.25, cerca il volume della stessa squadra in un mercato che stia in 1.30-1.65 (gol squadra, 1 + multigol, "prima a X corner"), senza alzare la linea oltre quello che i dati reggono.
+- **Coppe europee all'ultima giornata:** guarda la classifica. Chi è già qualificato può fare turnover; chi è eliminato può staccare la spina.
 
 ## Procedura
 1. Calendario della giornata su SofaScore (`/it/football/AAAA-MM-GG`), solo i campionati richiesti.

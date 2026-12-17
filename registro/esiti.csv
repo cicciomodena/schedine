@@ -41,3 +41,7 @@ data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,not
 2026-12-13,giro,Ligue 1,Rennes-Monaco,,Gol,,giocata (multipla),vinta,,
 2026-12-13,giro,Bundesliga,Hoffenheim-Bayern,3-1,Corner 2 (Bayern),,giocata (multipla),persa,,Bayern senza Kane/Olise/Kimmich; gamba segnalata fragile
 2026-12-13,giro,Premier League,Coventry-Aston Villa,0-4,Gol,,giocata (multipla),persa,,gamba segnalata fragile
+2026-12-17,giro,Conference League,Braga-Egnatia,,1 + Multigol 2-6,1.30,consigliata,in attesa,,Braga in casa 3-2/4-0/3-0; deve vincere
+2026-12-17,giro,Conference League,Kauno Zalgiris-Freiburg,,Freiburg Over 1.5 gol squadra,1.33,consigliata,in attesa,,Freiburg 5 vittorie su 5 in trasferta; Kauno ha subito 3+ gol in 4 delle 5 partite di Conference
+2026-12-17,giro,Conference League,Twente-Kairat,,Prima a 5 corner: Twente,1.33,consigliata,in attesa,,Twente in casa almeno 5 corner in 7 su 7 (avversari max 5); 3 sconfitte di fila quindi niente segno
+2026-12-17,giro,Conference League,Nordsjaelland-KuPS,,KuPS non segna,1.57,scartata,in attesa,,fragile: Nordsjaelland ha subito gol in 3 delle ultime 5 in casa
