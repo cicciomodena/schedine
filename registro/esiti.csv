@@ -1,0 +1,43 @@
+data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,note
+2026-12-11,raddoppio,Serie A,Udinese-Frosinone,2-3,Under cartellini,,consigliata,persa,7 gialli,arbitro Calzavara: 2.4 gialli in 5 gare di A ma 5.2 in carriera
+2026-12-11,raddoppio,Serie A,Udinese-Frosinone,2-3,Frosinone Over 1.5 gol squadra,,consigliata,vinta,3 gol Frosinone,vinta al 93'
+2026-12-12,raddoppio,Serie A,Lecce-Sassuolo,0-1,Over 2.5 cartellini,1.36,consigliata,vinta,6 gialli (3-3),
+2026-12-12,raddoppio,Serie A,Lecce-Sassuolo,0-1,Lecce Over 4.5 corner,1.48,consigliata,vinta,5 corner Lecce,al limite
+2026-12-12,raddoppio,Serie A,Lecce-Sassuolo,0-1,Over 1.5 gol,,solo nel Bet Builder,persa,1 gol,gamba aggiunta per alzare la quota
+2026-12-12,raddoppio,Serie A,Como-Bologna,2-1,Under 3.5 gol,1.36,consigliata,vinta,3 gol,al limite
+2026-12-12,live,Premier League,Liverpool-Leeds,0-0,Liverpool segna (dal 67'),2.00,sconsigliata,sarebbe persa,0 gol (18 tiri; 7 in porta),giusto non giocarla
+2026-12-13,raddoppio,Serie A,Napoli-Milan,1-1,Under 3.5 gol,1.42,consigliata,vinta,2 gol,
+2026-12-13,raddoppio,Serie A,Napoli-Milan,1-1,Corner 1X2: 1 (Napoli),1.67,scartata,sarebbe persa,corner 3-5,giusto scartarla: Napoli perde i corner contro squadre di possesso
+2026-12-13,raddoppio,Serie A,Napoli-Milan,1-1,Over 3.5 punti cartellini,1.90,scartata,sarebbe persa,3 gialli,scartata dopo l'analisi partita per partita
+2026-12-14,raddoppio,Serie A,Atalanta-Genoa,3-0,1X,,consigliata,vinta,3-0,
+2026-12-14,raddoppio,Serie A,Atalanta-Genoa,3-0,Atalanta segna,,consigliata,vinta,3 gol,
+2026-12-14,raddoppio,Serie A,Atalanta-Genoa,3-0,Atalanta Over 14.5 tiri,,consigliata,vinta,20 tiri,abbassata da 15.5 per il calo dopo le coppe: non si è visto
+2026-12-14,raddoppio,Serie A,Atalanta-Genoa,3-0,Atalanta Over 3.5 tiri in porta,,consigliata,vinta,8 tiri in porta,
+2026-12-14,raddoppio,Serie A,Atalanta-Genoa,3-0,Genoa Under 4.5 corner,,consigliata,vinta,3 corner Genoa,
+2026-12-14,raddoppio,Serie A,Atalanta-Genoa,3-0,Under 4.5 gol,,consigliata,vinta,3 gol,
+2026-12-14,raddoppio,Serie A,Atalanta-Genoa,3-0,Atalanta max 2 gialli,,consigliata,vinta,1 giallo,
+2026-12-14,raddoppio,Serie A,Juventus-Monza,1-2,Juventus Over 1.5 gol squadra,,consigliata,persa,1 gol (13 tiri; 3 in porta),Yildiz in panchina; Kolo Muani squalificato; Thuram e Locatelli infortunati
+2026-12-14,raddoppio,Serie A,Juventus-Monza,1-2,Monza max 3 tiri in porta,,consigliata,vinta,2 tiri in porta,ma 2 gol (uno autogol)
+2026-12-12,giro,Serie B,Pisa-Ascoli,1-1,Almeno 3 corner in entrambi i tempi,,giocata (multipla),vinta,,multipla 15 gambe quota 2795.60 da 2.35 euro: persa (7 su 15)
+2026-12-12,giro,Serie C,Juve Stabia-Padova,,Gol,,giocata (multipla),vinta,,
+2026-12-12,giro,Bundesliga,Koln-Lipsia,,Over 3.5,,giocata (multipla),vinta,,
+2026-12-12,giro,Bundesliga,Dortmund (partita del 12/12),,Gol + Over,,giocata (multipla),vinta,,
+2026-12-12,giro,Liga,Villarreal (partita del 12/12),,1X + Over 5.5 corner,,giocata (multipla),vinta,,
+2026-12-12,giro,Liga,Barcellona (partita del 12/12),,Barcellona Over 2.5 squadra,,giocata (multipla),vinta,,
+2026-12-12,giro,Liga,Betis (partita del 12/12),,1X + Gol,,giocata (multipla),vinta,,
+2026-12-12,giro,Premier League,Fulham-Brentford,0-2,Gol,,giocata (multipla),persa,,Gol contro squadra che tiene la porta
+2026-12-12,giro,Premier League,Ipswich-Newcastle,0-3,Gol,,giocata (multipla),persa,,Gol contro squadra forte
+2026-12-12,giro,Ligue 1,PSG-Paris FC,2-0,Gol,,giocata (multipla),persa,,Gol contro big che domina
+2026-12-12,giro,Premier League,Liverpool-Leeds,0-0,Over 3.5 punti cartellini,,giocata (multipla),persa,3 gialli,solo arbitro severo non basta
+2026-12-12,giro,Serie B,Cesena-Palermo,0-1,Over 2.5,,giocata (multipla),persa,1 gol,
+2026-12-12,giro,Bundesliga,Gladbach-Francoforte,,Entrambe almeno 3 corner,,giocata (multipla),persa,Gladbach 2 corner (totale 14),la squadra che subisce il possesso batte pochi corner
+2026-12-12,giro,Ligue 1,Nizza-Lens,1-2,1X + Over 1.5,,giocata (multipla),persa,,
+2026-12-12,giro,Ligue 1,Brest (partita del 12/12),0-1,1,,giocata (multipla),persa,,
+2026-12-13,giro,Liga,Atletico Madrid-Valencia,2-2,1,,giocata (multipla),persa,0.56 xG Atletico,multipla 13 gambe quota 109.05 da 1.20 euro: persa alla prima; Atletico senza vittorie da 3+
+2026-12-13,giro,Eredivisie,Groningen-Feyenoord,,Gol,,giocata (multipla),vinta,,
+2026-12-13,giro,Serie C,Potenza-Giugliano,,1 + Over 1.5,,giocata (multipla),vinta,,
+2026-12-13,giro,Premier League,Arsenal (partita del 13/12),,1X + Over 1.5,,giocata (multipla),vinta,,
+2026-12-13,giro,Belgio,Brugge-Westerlo,,Gol,,giocata (multipla),vinta,,
+2026-12-13,giro,Ligue 1,Rennes-Monaco,,Gol,,giocata (multipla),vinta,,
+2026-12-13,giro,Bundesliga,Hoffenheim-Bayern,3-1,Corner 2 (Bayern),,giocata (multipla),persa,,Bayern senza Kane/Olise/Kimmich; gamba segnalata fragile
+2026-12-13,giro,Premier League,Coventry-Aston Villa,0-4,Gol,,giocata (multipla),persa,,gamba segnalata fragile
