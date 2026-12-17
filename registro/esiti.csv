@@ -41,7 +41,14 @@ data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,not
 2026-12-13,giro,Ligue 1,Rennes-Monaco,,Gol,,giocata (multipla),vinta,,
 2026-12-13,giro,Bundesliga,Hoffenheim-Bayern,3-1,Corner 2 (Bayern),,giocata (multipla),persa,,Bayern senza Kane/Olise/Kimmich; gamba segnalata fragile
 2026-12-13,giro,Premier League,Coventry-Aston Villa,0-4,Gol,,giocata (multipla),persa,,gamba segnalata fragile
-2026-12-17,giro,Conference League,Braga-Egnatia,,1 + Multigol 2-6,1.30,consigliata,in attesa,,Braga in casa 3-2/4-0/3-0; deve vincere
-2026-12-17,giro,Conference League,Kauno Zalgiris-Freiburg,,Freiburg Over 1.5 gol squadra,1.33,consigliata,in attesa,,Freiburg 5 vittorie su 5 in trasferta; Kauno ha subito 3+ gol in 4 delle 5 partite di Conference
-2026-12-17,giro,Conference League,Twente-Kairat,,Prima a 5 corner: Twente,1.33,consigliata,in attesa,,Twente in casa almeno 5 corner in 7 su 7 (avversari max 5); 3 sconfitte di fila quindi niente segno
-2026-12-17,giro,Conference League,Nordsjaelland-KuPS,,KuPS non segna,1.57,scartata,in attesa,,fragile: Nordsjaelland ha subito gol in 3 delle ultime 5 in casa
+2026-12-17,giro,Conference League,Panathinaikos-Brighton,,Under 3.5,,consigliata (v2),in attesa,,A Pana casa totali <=3 5/6 · B Brighton fuori totali <=3 5/6; salta se gara aperta come Pana-Asteras 5-1
+2026-12-17,giro,Conference League,Pafos-Hearts,,Hearts segna,,consigliata (v2),in attesa,,A Hearts fuori segna 5/6 · B Pafos casa subisce 5/6
+2026-12-17,giro,Conference League,Gent-Brann,,Gent segna,,consigliata (v2),in attesa,,A Gent casa segna 6/6 · B Brann fuori subisce 5/6
+2026-12-17,giro,Conference League,CSKA Sofia-Thun,,CSKA segna,,consigliata (v2),in attesa,,A CSKA casa segna 5/6 · B Thun fuori subisce 5/5
+2026-12-17,giro,Conference League,Ajax-Getafe,,Getafe non segna,,consigliata (v2),in attesa,,A Getafe fuori 0 gol 5/6 (unico gol contro dilettanti) · B Ajax casa porta inviolata 4/6; salta se Getafe (25°) si sbilancia
+2026-12-17,giro,Conference League,Atalanta-Mjallby,,Atalanta Over 14.5 tiri,,consigliata (v2),in attesa,,A Atalanta casa >=15 tiri 6/6 · B Mjallby fuori concede >=15 4/6; dati Mjallby fermi al 29/11
+2026-12-17,giro,Conference League,Lugano-Sint-Truiden,,Gol,,consigliata (v2),in attesa,,Lugano casa segna 6/6 e subisce 4/6 · ST fuori segna 6/6 e subisce 4/6; salta se ST blinda come in Conference (4 porte inviolate su 5)
+2026-12-17,giro,Conference League,U. Craiova-Kobenhavn,,Craiova Over 1.5 gol squadra,,consigliata (v2),in attesa,,A Craiova casa >=2 gol 5/6 · B Kobenhavn fuori subisce >=2 4/6
+2026-12-17,giro,Conference League,Braga-Egnatia,,Braga Over 4.5 corner,,consigliata (v2),in attesa,,A Braga casa >=5 corner 5/6 · B Egnatia fuori concede >=5 4/6
+2026-12-17,giro,Conference League,Crvena zvezda-Trabzonspor,,Over 2.5,,consigliata (v2),in attesa,,A CZ casa totali >=3 5/6 · B Trabzon fuori totali >=3 4/6
+2026-12-17,giro,Conference League,Kauno Zalgiris-Freiburg,,Freiburg Over 1.5 gol squadra,1.33,ritirata (v1),in attesa,,con il metodo v2 non passa: Freiburg fuori >=2 gol 3/6 · Kauno casa subisce >=2 1/6
