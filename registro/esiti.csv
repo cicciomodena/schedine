@@ -41,14 +41,28 @@ data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,not
 2026-12-13,giro,Ligue 1,Rennes-Monaco,,Gol,,giocata (multipla),vinta,,
 2026-12-13,giro,Bundesliga,Hoffenheim-Bayern,3-1,Corner 2 (Bayern),,giocata (multipla),persa,,Bayern senza Kane/Olise/Kimmich; gamba segnalata fragile
 2026-12-13,giro,Premier League,Coventry-Aston Villa,0-4,Gol,,giocata (multipla),persa,,gamba segnalata fragile
-2026-12-17,giro,Conference League,Panathinaikos-Brighton,,Under 3.5,,consigliata (v2),in attesa,,A Pana casa totali <=3 5/6 · B Brighton fuori totali <=3 5/6; salta se gara aperta come Pana-Asteras 5-1
-2026-12-17,giro,Conference League,Pafos-Hearts,,Hearts segna,,consigliata (v2),in attesa,,A Hearts fuori segna 5/6 · B Pafos casa subisce 5/6
-2026-12-17,giro,Conference League,Gent-Brann,,Gent segna,,consigliata (v2),in attesa,,A Gent casa segna 6/6 · B Brann fuori subisce 5/6
-2026-12-17,giro,Conference League,CSKA Sofia-Thun,,CSKA segna,,consigliata (v2),in attesa,,A CSKA casa segna 5/6 · B Thun fuori subisce 5/5
-2026-12-17,giro,Conference League,Ajax-Getafe,,Getafe non segna,,consigliata (v2),in attesa,,A Getafe fuori 0 gol 5/6 (unico gol contro dilettanti) · B Ajax casa porta inviolata 4/6; salta se Getafe (25°) si sbilancia
-2026-12-17,giro,Conference League,Atalanta-Mjallby,,Atalanta Over 14.5 tiri,,consigliata (v2),in attesa,,A Atalanta casa >=15 tiri 6/6 · B Mjallby fuori concede >=15 4/6; dati Mjallby fermi al 29/11
-2026-12-17,giro,Conference League,Lugano-Sint-Truiden,,Gol,,consigliata (v2),in attesa,,Lugano casa segna 6/6 e subisce 4/6 · ST fuori segna 6/6 e subisce 4/6; salta se ST blinda come in Conference (4 porte inviolate su 5)
-2026-12-17,giro,Conference League,U. Craiova-Kobenhavn,,Craiova Over 1.5 gol squadra,,consigliata (v2),in attesa,,A Craiova casa >=2 gol 5/6 · B Kobenhavn fuori subisce >=2 4/6
-2026-12-17,giro,Conference League,Braga-Egnatia,,Braga Over 4.5 corner,,consigliata (v2),in attesa,,A Braga casa >=5 corner 5/6 · B Egnatia fuori concede >=5 4/6
-2026-12-17,giro,Conference League,Crvena zvezda-Trabzonspor,,Over 2.5,,consigliata (v2),in attesa,,A CZ casa totali >=3 5/6 · B Trabzon fuori totali >=3 4/6
-2026-12-17,giro,Conference League,Kauno Zalgiris-Freiburg,,Freiburg Over 1.5 gol squadra,1.33,ritirata (v1),in attesa,,con il metodo v2 non passa: Freiburg fuori >=2 gol 3/6 · Kauno casa subisce >=2 1/6
+2026-12-17,giro,Conference League,Panathinaikos-Brighton,1-1,Under 3.5,,consigliata (v2),vinta,2 gol,A Pana casa totali <=3 5/6 · B Brighton fuori totali <=3 5/6; salta se gara aperta come Pana-Asteras 5-1
+2026-12-17,giro,Conference League,Pafos-Hearts,0-2,Hearts segna,,consigliata (v2),vinta,Hearts 2 gol (9 tiri in porta),A Hearts fuori segna 5/6 · B Pafos casa subisce 5/6
+2026-12-17,giro,Conference League,Gent-Brann,2-0,Gent segna,,consigliata (v2),vinta,Gent 2 gol,A Gent casa segna 6/6 · B Brann fuori subisce 5/6
+2026-12-17,giro,Conference League,CSKA Sofia-Thun,4-1,CSKA segna,,consigliata (v2),vinta,CSKA 4 gol (10 tiri in porta),A CSKA casa segna 5/6 · B Thun fuori subisce 5/5
+2026-12-17,giro,Conference League,Ajax-Getafe,1-2,Getafe non segna,,consigliata (v2),persa,"Getafe 2 gol, 30 tiri; Ajax con un espulso",A Getafe fuori 0 gol 5/6 (unico gol contro dilettanti) · B Ajax casa porta inviolata 4/6; salta se Getafe (25°) si sbilancia
+2026-12-17,giro,Conference League,Atalanta-Mjallby,4-0,Atalanta Over 14.5 tiri,,consigliata (v2),vinta,25 tiri (10 in porta),A Atalanta casa >=15 tiri 6/6 · B Mjallby fuori concede >=15 4/6; dati Mjallby fermi al 29/11
+2026-12-17,giro,Conference League,Lugano-Sint-Truiden,2-0,Gol,,consigliata (v2),persa,"Sint-Truiden 0 gol (4 tiri in porta, 1 grande occasione)",Lugano casa segna 6/6 e subisce 4/6 · ST fuori segna 6/6 e subisce 4/6; salta se ST blinda come in Conference (4 porte inviolate su 5)
+2026-12-17,giro,Conference League,U. Craiova-Kobenhavn,0-3,Craiova Over 1.5 gol squadra,,consigliata (v2),persa,"Craiova 0 gol, 0 tiri in porta",A Craiova casa >=2 gol 5/6 · B Kobenhavn fuori subisce >=2 4/6
+2026-12-17,giro,Conference League,Braga-Egnatia,4-2,Braga Over 4.5 corner,,consigliata (v2),vinta,Braga 7 corner,A Braga casa >=5 corner 5/6 · B Egnatia fuori concede >=5 4/6
+2026-12-17,giro,Conference League,Crvena zvezda-Trabzonspor,2-1,Over 2.5,,consigliata (v2),vinta,3 gol,A CZ casa totali >=3 5/6 · B Trabzon fuori totali >=3 4/6
+2026-12-17,giro,Conference League,Kauno Zalgiris-Freiburg,0-3,Freiburg Over 1.5 gol squadra,1.33,ritirata (v1),sarebbe vinta,Freiburg 3 gol,con il metodo v2 non passa: Freiburg fuori >=2 gol 3/6 · Kauno casa subisce >=2 1/6
+2026-12-17,giro,Conference League,Nordsjaelland-KuPS,5-1,Nordsjaelland Over 1.5 gol squadra,,riserva (v2),sarebbe vinta,5 gol Nordsjaelland,A 5/6 · B 4/6
+2026-12-17,giro,Conference League,Twente-Kairat,1-0,Twente almeno 14 tiri,,riserva (v2),sarebbe vinta,17 tiri,A 5/5 · B 4/5
+2026-12-17,giro,Conference League,Midtjylland-Hajduk,0-0,Over 1.5,,riserva (v2),sarebbe persa,0 gol,A 6/6 · B 4/6
+2026-12-17,giro,Conference League,Jablonec-Iberia,1-0,Under 2.5,,riserva (v2),sarebbe vinta,1 gol,A 4/6 · B 4/6
+2026-12-17,giro,Conference League,Braga-Egnatia,4-2,Prima a 4 corner: Braga,1.45,"giocata (multipla 50.70, 1.80 euro)",vinta,corner 7-4,"8 su 10, multipla persa"
+2026-12-17,giro,Conference League,Ajax-Getafe,1-2,Entrambe almeno 2 punti cartellini,1.70,"giocata (multipla 50.70, 1.80 euro)",vinta,"gialli 1-5, rosso Ajax","8 su 10, multipla persa"
+2026-12-17,giro,Conference League,Crvena zvezda-Trabzonspor,2-1,Over 2.5,1.50,"giocata (multipla 50.70, 1.80 euro)",vinta,3 gol,"8 su 10, multipla persa"
+2026-12-17,giro,Conference League,Lugano-Sint-Truiden,2-0,Gol,1.40,"giocata (multipla 50.70, 1.80 euro)",persa,Sint-Truiden 0 gol,"8 su 10, multipla persa"
+2026-12-17,giro,Conference League,Gent-Brann,2-0,1X + Over 1.5,1.38,"giocata (multipla 50.70, 1.80 euro)",vinta,2 gol,"8 su 10, multipla persa"
+2026-12-17,giro,Conference League,CSKA Sofia-Thun,4-1,Gol,1.44,"giocata (multipla 50.70, 1.80 euro)",vinta,4-1,"8 su 10, multipla persa"
+2026-12-17,giro,Conference League,Panathinaikos-Brighton,1-1,Under 3.5,1.42,"giocata (multipla 50.70, 1.80 euro)",vinta,2 gol,"8 su 10, multipla persa"
+2026-12-17,giro,Conference League,Pafos-Hearts,0-2,Gol,1.44,"giocata (multipla 50.70, 1.80 euro)",persa,Pafos 0 gol (2 tiri in porta); la gamba proposta era Hearts segna,"8 su 10, multipla persa"
+2026-12-17,giro,Conference League,U. Craiova-Kobenhavn,0-3,Over 1.5,1.27,"giocata (multipla 50.70, 1.80 euro)",vinta,3 gol; la gamba proposta (Craiova almeno 2 gol) era persa,"8 su 10, multipla persa"
+2026-12-17,giro,Conference League,Atalanta-Mjallby,4-0,Atalanta Over 6.5 tiri in porta,1.50,"giocata (multipla 50.70, 1.80 euro)",vinta,10 tiri in porta,"8 su 10, multipla persa"
