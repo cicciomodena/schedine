@@ -39,4 +39,4 @@ Se Francesco manda lo screenshot della schedina, analizza QUELLA. Esiti su SofaS
 ## Registro lezioni
 - 12/12 multipla 15 gambe (quota 2795.60, 2.35 €): 7 vinte, 8 perse. Tre Gol su tre persi contro squadre forti che hanno tenuto la porta; Gladbach 2 corner; Over cartellini su solo arbitro.
 - 13/12 multipla 13 gambe (quota 109.05, 1.20 €): persa alla prima, Atlético-Valencia 1 (Atlético senza vittorie, 0.56 xG). Perse anche due gambe già segnalate come fragili (Bayern senza 3 titolari, Coventry-Villa Gol).
-- 17/12 Conference: primo giro con il metodo v2 (18 partite, 216 partite di storico raccolte). Esiti da registrare.
+- 17/12 Conference, primo giro v2 (18 partite analizzate): proposte 7 su 10, riserve 3 su 4. Schedina giocata da Francesco con i mercati alzati: 8 su 10, quota 50.70, persa per due Gol (Lugano-Sint-Truiden 2-0, Pafos-Hearts 0-2). Per ogni gamba servono anche gli upgrade controllati a due lati (regola 10 di `analisi-schedine`).

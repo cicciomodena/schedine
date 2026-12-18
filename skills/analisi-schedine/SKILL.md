@@ -39,6 +39,9 @@ La scelta spetta a Francesco: chiedi se ha già scelto le partite o se vuole una
 7. **Formazioni (obbligatorio).** Se mancano 2+ titolari offensivi o di centrocampo, le serie di volume di quella squadra non valgono più: togli le gambe collegate. SofaScore a volte mostra solo la formazione probabile: conferma l'ufficiale su un'altra fonte (es. pazzidifanta).
 8. **Contesto.** Classifica e motivazioni (già qualificati → turnover; eliminati → possono staccare la spina), turni infrasettimanali, ultime coppe.
 9. **Niente gambe per alzare la quota.** Se una gamba entra solo per arrivare alla quota, toglila.
+10. **Gambe giocabili e upgrade.** Evita come gamba principale i mercati che di solito stanno sotto 1.25 (la favorita segna, Over 0.5 squadra, doppia chance della big). Per ogni gamba dai anche 1-2 upgrade sulla stessa lettura (es. "X segna" → "1X + Over 1.5", "Gol", "Over 1.5") con i loro conteggi a due lati. Un upgrade che aggiunge una condizione sull'altra squadra va controllato anche da quel lato (17/12: "Hearts segna" trasformato in "Gol", ma il Pafos in casa aveva segnato 4/6 e l'Hearts fuori subiva gol solo 3/6 → 0-2, persa).
+11. **Gol senza volume.** Se una squadra segna tanto ma tira poco (tiri e tiri in porta bassi), la serie di gol è fragile: niente Over squadra su di lei (17/12 Craiova: 0 tiri in porta, 0-3).
+12. **"Non segna" contro chi deve vincere.** Una squadra costretta al risultato si sbilancia e tira molto: il "non segna" su di lei è fragile anche con una serie buona (17/12 Getafe: 30 tiri, 2 gol).
 
 ## Registro per regola (è così che si dimostra l'affidabilità)
 Prima della partita ogni gamba va in `registro/esiti.csv` (archivio GitHub cicciomodena/schedine) con: mercato, regola usata, i due conteggi (es. "A 6/6 · B 6/6"), scenario che la fa perdere. Dopo la partita: esito e numeri finali da SofaScore. Ogni ~30 gambe: quante vinte per tipo di mercato e per soglia (5/6 contro 4/6), e si aggiornano le regole di conseguenza.
@@ -68,3 +71,4 @@ Per ogni gamba: partita e orario · mercato · i due conteggi (A x/6 · B x/6) c
 - 14/12 Atalanta-Genoa 3-0: tutte le gambe vinte. Il calo dopo le coppe non si è visto: avviso, non motivo per scartare.
 - 14/12 Juventus-Monza 1-2: Juve Over 1.5 persa senza Yildiz, Kolo Muani, Thuram, Locatelli → controllo assenze obbligatorio.
 - 17/12: proposta una schedina con un segno a quota bassa dopo aver detto "niente segni", e aperto Sisal dopo che Francesco aveva detto di non farlo. Da qui il metodo v2: due lati, campione minimo, niente quote, coerenza.
+- 17/12 Conference, primo giro v2: gambe proposte 7 su 10, riserve 3 su 4. Perse: Getafe non segna (1-2), Lugano-Sint-Truiden Gol (2-0), Craiova almeno 2 gol (0-3). Alcune gambe erano a 1.16: Francesco le ha alzate cambiando mercato e ha fatto 8 su 10 (perse il Gol in Pafos-Hearts e Lugano-Sint-Truiden). Da qui le regole 10-12.
