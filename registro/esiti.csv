@@ -91,3 +91,17 @@ data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,not
 2026-12-20,raddoppio,Serie A,Fiorentina-Bologna,,Over 2.5,,scartata,,,A 5/6 · B 4/6 ma il Bologna fuori si ferma sulla linea (3-0-3-6-2-3)
 2026-12-20,raddoppio,Serie A,Fiorentina-Bologna,,Bologna Over 3.5 tiri in porta,,scartata,,,A 5/6 · B 5/6 ma Bologna senza 3 titolari (regola 7)
 2026-12-20,raddoppio,Serie A,Fiorentina-Bologna,,Under 4.5 gialli,,scartata,,,A 4/6 · B 3/6; arbitro Chiffi 2.3 gialli in 6 gare quest'anno
+2026-12-20,giro,Eredivisie,PSV-PEC Zwolle,,Over 8.5 corner totali,,consigliata (v2),,,"A PSV casa 6/6 (9-14-12-11-10-14) · B Zwolle fuori 6/6 (14-18-9-9-11-19); salta se PSV segna presto e rallenta"
+2026-12-20,giro,Serie B,Catanzaro-Arezzo,,Catanzaro Multigol casa 1-3,,consigliata (v2),,,"A Catanzaro casa 1-3 gol 6/6 · B Arezzo fuori subisce 1-3 5/6; salta se Arezzo blinda come a Entella (0-1)"
+2026-12-20,giro,Bundesliga,Union Berlin-Hoffenheim,,Union segna,,consigliata (v2),,,"A Union casa segna 5/6 · B Hoffenheim fuori subisce 6/6; Hoffenheim senza Kabak e Burger; salta se Union a 0 tiri in porta come col Dortmund"
+2026-12-20,giro,Eredivisie,GA Eagles-Ajax,,Gol,,consigliata (v2),,,"GAE segna 5/6 · Ajax subisce 5/6; Ajax segna 6/6 · GAE subisce 6/6; salta se GAE non concretizza come con Fortuna (10 tiri in porta, 0 gol)"
+2026-12-20,giro,Premier League,Arsenal-Man Utd,,Arsenal Multigol casa 1-3,,consigliata (v2),,,"A Arsenal casa 1-3 gol 5/6 · B Utd fuori subisce 1-3 5/6; salta se Arsenal fa 4+ (4-1 Bournemouth, Liverpool-Utd 4-0)"
+2026-12-20,giro,Serie B,Palermo-Entella,,Palermo Multigol casa 1-3,,consigliata (v2),,,"A Palermo casa 1-3 gol 5/6 · B Entella fuori subisce 1-3 5/6; Entella fuori concede pochi tiri; Palermo 120' in Coppa il 15/12"
+2026-12-20,giro,Pro League,Westerlo-Gent,,Gent Over 3.5 corner,,consigliata (v2),,,"A Gent fuori >=4 corner 5/6 · B Westerlo casa concede >=4 5/6; salta se Gent va avanti e si chiude (0 corner a Cercle)"
+2026-12-20,giro,Bundesliga,Freiburg-Stuttgart,,Over 7.5 tiri in porta totali,,consigliata (v2),,,"A Freiburg casa 5/6 (9-9-9-13-5-9) · B Stuttgart fuori 6/6 (14-11-15-8-14-13); Freiburg senza Matanovic e Scherhant, Stuttgart senza Chabot e Hendriks"
+2026-12-20,giro,Pro League,USG-Club Brugge,,Over 8.5 corner totali,,consigliata (v2),,,"A USG casa 5/6 · B Brugge fuori 5/6; big match 1a contro 2a, salta se bloccata"
+2026-12-20,giro,LaLiga,Celta-Atletico Madrid,,Under 3.5,,consigliata (v2) fiducia media-bassa,,,"A Celta casa 5/6 · B Atletico fuori 5/6; precedenti ultimi 5 <=2 gol; ma Atletico ultime 3 di campionato 3-11-4 gol totali (regola 15)"
+2026-12-20,giro,Premier League,Brighton-Ipswich,,Brighton Over 14.5 tiri,,riserva (v2),,,"A Brighton casa >=15 tiri 6/6 · B Ipswich fuori concede >=15 4/6"
+2026-12-20,giro,Bundesliga,Schalke-M'gladbach,,M'gladbach Over 10.5 tiri,,riserva (v2),,,"A Gladbach fuori 5/6 · B Schalke casa concede 5/6; Schalke 0 gol nelle 6 casalinghe"
+2026-12-20,giro,LaLiga,Getafe-Levante,,Under 3.5,,riserva (v2),,,"A 5/6 · B 5/6 ma quota probabilmente sotto 1.30; Under 2.5 3/6 · 3/6"
+2026-12-20,giro,Premier League,Forest-Everton,,Under 4.5 cartellini,,riserva (v2),,,"A Forest casa 5/6 · B Everton fuori 4/6; arbitro Barrott 3.3 gialli quest'anno"
