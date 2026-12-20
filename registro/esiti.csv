@@ -66,3 +66,24 @@ data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,not
 2026-12-17,giro,Conference League,Pafos-Hearts,0-2,Gol,1.44,"giocata (multipla 50.70, 1.80 euro)",persa,Pafos 0 gol (2 tiri in porta); la gamba proposta era Hearts segna,"8 su 10, multipla persa"
 2026-12-17,giro,Conference League,U. Craiova-Kobenhavn,0-3,Over 1.5,1.27,"giocata (multipla 50.70, 1.80 euro)",vinta,3 gol; la gamba proposta (Craiova almeno 2 gol) era persa,"8 su 10, multipla persa"
 2026-12-17,giro,Conference League,Atalanta-Mjallby,4-0,Atalanta Over 6.5 tiri in porta,1.50,"giocata (multipla 50.70, 1.80 euro)",vinta,10 tiri in porta,"8 su 10, multipla persa"
+2026-12-19,raddoppio,Serie A,Milan-Como,1-1,Milan Multigol casa 1-3,,"consigliata (v2), giocata nella combo Milan-Como 2.23",vinta,"Milan 1 gol (17 tiri, 4 in porta)",A Milan casa 1-3 gol 5/6 · B Como fuori subisce 1-3 6/6
+2026-12-19,raddoppio,Serie A,Milan-Como,1-1,Pulisic almeno 2 tiri,,"giocata nella combo Milan-Como 2.23, non analizzata",vinta,,
+2026-12-19,raddoppio,Serie A,Milan-Como,1-1,Entrambe almeno 1 cartellino,,"giocata nella combo Milan-Como 2.23, non consigliata",persa,0 gialli,gamba riempitivo: gialli totali <=5 in 6/6 · 6/6; la combo è persa solo per questa
+2026-12-19,raddoppio,Serie A,Roma-Juventus,0-3,1X + Over 1.5,,"consigliata (v2), non giocata",sarebbe persa,"Juve 7 grandi occasioni contro 1, xG 0.91-2.50",A Roma casa 6/6 · B Juve fuori 5/6; ignorati Roma senza 3 difensori e 1 gol nelle 3 partite prima
+2026-12-19,raddoppio,Serie A,Roma-Juventus,0-3,Roma Multigol casa 2-4,,"proposta per il bonus, non giocata",sarebbe persa,Roma 0 gol (13 tiri),A 6/6 · B 4/6
+2026-12-19,raddoppio,Serie A,Sassuolo-Parma,4-1,Over 1.5,,scartata,sarebbe vinta,"5 gol, xG 3.68-0.94",A 5/6 · B 5/6; scartata per precedenti con pochi gol e scontro salvezza
+2026-12-19,raddoppio,Serie A,Sassuolo-Parma,4-1,Over 6.5 corner,,scartata (solo bonus),sarebbe vinta,13 corner (10-3),A 5/6 · B 5/6
+2026-12-19,giro,Serie A,Sassuolo-Parma,4-1,Parma Over 1.5 cartellini,1.41,"giocata (multipla 105.33, 8.60 euro), scelta di Francesco",vinta,Parma 6 gialli,
+2026-12-19,giro,Serie C,Sorrento-Potenza,1-1,X2 + Over 1.5,1.73,"giocata (multipla 105.33, 8.60 euro), scelta di Francesco",vinta,1-1,
+2026-12-19,giro,Serie B,Benevento-Pisa,4-1,Over 8.5 corner,1.46,"giocata (multipla 105.33, 8.60 euro)",persa,8 corner (2-6),proposta Over 9.5: A 5/6 · B 6/6 con due partite esattamente a 10
+2026-12-19,giro,Serie B,Carrarese-Avellino,1-1,Carrarese Multigol casa 1-3,1.32,"giocata (multipla 105.33, 8.60 euro)",vinta,1 gol,A 5/6 · B 5/6
+2026-12-19,giro,Serie B,Padova-Cesena,2-0,Padova Multigol casa 1-3,1.40,"giocata (multipla 105.33, 8.60 euro)",vinta,2 gol,A 5/6 · B 5/6
+2026-12-19,giro,Bundesliga,Mainz-Koln,2-2,Mainz Multigol casa 1-3,1.30,"giocata (multipla 105.33, 8.60 euro)",vinta,2 gol,A 6/6 · B 5/6
+2026-12-19,giro,Bundesliga,Elversberg-HSV,1-1,Over 2.5 (proposta; mercato giocato non visibile nello screenshot),,"giocata (multipla 105.33, 8.60 euro)",persa,"2 gol, xG 2.68-0.53",A 5/6 · B 5/6; dominio senza gol
+2026-12-19,giro,Liga,Valencia-Espanyol,0-2,Over 4.5 cartellini,1.76,"giocata (multipla 105.33, 8.60 euro)",vinta,7 gialli (5-2),A 5/6 · B 5/6; arbitro non noto al momento dell'analisi
+2026-12-19,giro,Eredivisie,Fortuna Sittard-Sparta,1-2,Gol,1.60,"giocata (multipla 105.33, 8.60 euro)",vinta,1-2,A 4/6 · B 6/6; precedenti 3 volte 2-2
+2026-12-19,giro,Serie B,Ascoli-Modena,0-2,Ascoli Multigol casa 1-3,1.38,"giocata (multipla 105.33, 8.60 euro)",persa,"Ascoli 0 gol (6 tiri, xG 0.40, un espulso)",A 6/6 · B 5/6; contro la 2ª in classifica
+2026-12-19,giro,Eredivisie,Utrecht-Heerenveen,0-0,Utrecht Multigol casa 1-3,1.32,"giocata (multipla 105.33, 8.60 euro)",persa,"Utrecht 0 gol (6 tiri, xG 0.37)",A 6/6 · B 5/6; contro la 3ª in classifica che aveva vinto le ultime 4
+2026-12-19,giro,Liga,Barcellona-Real Sociedad,3-0,Gol + Over 2.5,1.60,"giocata (multipla 105.33, 8.60 euro)",persa,"Real Sociedad 0 gol (4 in porta, xG 0.94)","A 5/6 · B 5/5; regola già nota: Gol contro big che domina in casa; multipla 12 gambe persa"
+2026-12-19,giro,Liga,Sevilla-Racing,4-0,Corner 1X2: 1 (Siviglia),,"proposta (v2), non giocata",sarebbe vinta,corner 6-2,A 5/6 · B 5/6
+2026-12-19,giro,Bundesliga,Leverkusen-Frankfurt,4-1,Over 2.5,,"proposta (v2), non giocata",sarebbe vinta,5 gol,A 4/5 · B 5/6; precedenti Over 5/5
