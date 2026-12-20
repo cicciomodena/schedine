@@ -87,3 +87,7 @@ data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,not
 2026-12-19,giro,Liga,Barcellona-Real Sociedad,3-0,Gol + Over 2.5,1.60,"giocata (multipla 105.33, 8.60 euro)",persa,"Real Sociedad 0 gol (4 in porta, xG 0.94)","A 5/6 · B 5/5; regola già nota: Gol contro big che domina in casa; multipla 12 gambe persa"
 2026-12-19,giro,Liga,Sevilla-Racing,4-0,Corner 1X2: 1 (Siviglia),,"proposta (v2), non giocata",sarebbe vinta,corner 6-2,A 5/6 · B 5/6
 2026-12-19,giro,Bundesliga,Leverkusen-Frankfurt,4-1,Over 2.5,,"proposta (v2), non giocata",sarebbe vinta,5 gol,A 4/5 · B 5/6; precedenti Over 5/5
+2026-12-20,raddoppio,Serie A,Fiorentina-Bologna,,Gol,,"consigliata (v2) solo come gamba di doppia, fiducia media",,,"Fiorentina segna A 6/6 · B 4/6; Bologna segna A 6/6 · B 5/6; salta se il Bologna senza Orsolini, Ferguson e Pobega non crea (regola 7)"
+2026-12-20,raddoppio,Serie A,Fiorentina-Bologna,,Over 2.5,,scartata,,,A 5/6 · B 4/6 ma il Bologna fuori si ferma sulla linea (3-0-3-6-2-3)
+2026-12-20,raddoppio,Serie A,Fiorentina-Bologna,,Bologna Over 3.5 tiri in porta,,scartata,,,A 5/6 · B 5/6 ma Bologna senza 3 titolari (regola 7)
+2026-12-20,raddoppio,Serie A,Fiorentina-Bologna,,Under 4.5 gialli,,scartata,,,A 4/6 · B 3/6; arbitro Chiffi 2.3 gialli in 6 gare quest'anno
