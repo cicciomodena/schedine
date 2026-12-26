@@ -121,3 +121,6 @@ data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,not
 2026-12-26,giro,Premier League,Hull-Liverpool,,Hull Multigol casa 1-3,,riserva (v2),,,A Hull casa 6/6 · B Liverpool fuori subisce 1-3 4/6; solo se manca anche Van Dijk oltre ad Araujo
 2026-12-26,giro,Pro League,Kortrijk-Cercle Brugge,,Cercle Multigol ospite 1-3,,riserva (v2),,,A 5/6 · B 4/6
 2026-12-26,giro,Pro League,Standard-USG,,Union Multigol ospite 1-3,,riserva (v2),,,A 4/6 · B 5/6
+2026-12-26,giro,Serie B,Avellino-Juve Stabia,,Avellino Over 4.5 tiri in porta,,consigliata (v2),,,A Avellino casa >=5 5/6 (4-7-6-10-5-7) · B Juve Stabia fuori concede >=5 5/6 (2-6-6-6-7-10); salta se derby bloccato o Avellino avanti presto
+2026-12-26,giro,Serie B,Avellino-Juve Stabia,,1X + Over 1.5,,consigliata (v2),,,"A 5/6 (4-1 0-1 2-0 4-1 1-1 4-3) · B 5/6 (1-1 1-0 2-2 0-2 1-3 3-3); precedenti contrari: 2-0 e 0-0 nel 2025/26; salta con 0-0, 1-0 o vittoria Juve Stabia"
+2026-12-26,giro,Serie B,Avellino-Juve Stabia,,Gol,,scartata,,,A 4/6 · B 4/6: al limite; Juve Stabia Gol nelle ultime 6 totali ma precedenti 2-0 e 0-0
