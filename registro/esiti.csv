@@ -138,3 +138,7 @@ data,tipo,campionato,partita,risultato,mercato,quota,stato,esito,dato_finale,not
 2026-12-27,giro,Serie B,Virtus Entella-Benevento,,Benevento Under 1.5 gol squadra,,consigliata (v2) fiducia media,,,A Benevento fuori <=1 gol 5/6 (3-0-1-0-1-1) · B Entella casa subisce <=1 5/6 (1-1-2-1-1-1); margine stretto; Entella con 7 assenti e reduce da 0-5
 2026-12-27,giro,Serie B,Südtirol-Carrarese,,Carrarese Over 10.5 tiri,,consigliata (v2) fiducia media,,,A Carrarese fuori >=11 4/6 (10-15-16-10-15-16) · B Südtirol casa concede >=11 5/6 (9-12-25-11-18-17); precedenti 24 e 15; salta se Carrarese avanti e si abbassa
 2026-12-27,giro,Serie B,Modena-Palermo,,Over 1.5,,riserva (v2),,,A Modena casa 5/6 · B Palermo fuori 5/6; big match 2a contro 1a alle 12:30; ultimo precedente 0-0 con 9-3 tiri
+2026-12-27,raddoppio,Serie B,Modena-Palermo,,Over 1.5,,consigliata (v2) solo come gamba di doppia,,,A Modena casa 5/6 (3-0 1-1 2-0 3-0 3-0 1-0) · B Palermo fuori 5/6 (0-2 3-3 1-1 3-1 2-2 0-1); stagione 7/9 e 8/9; salta con 0-0 o 1-0 da gara bloccata come il precedente del 24/01/26
+2026-12-27,raddoppio,Serie B,Modena-Palermo,,1X + Over 1.5,,scartata come singola,,,A 5/6 · B 4/6; stagione 7/9 e 5/9; Palermo una sola sconfitta in 18 e imbattuto da 10 precedenti col Modena
+2026-12-27,raddoppio,Serie B,Modena-Palermo,,Gol,,scartata,,,"Palermo segna 6/6 ma Modena casa subisce solo 1/6; le porte inviolate del Modena sono contro squadre di bassa classifica"
+2026-12-27,raddoppio,Serie B,Modena-Palermo,,Modena Multigol casa 1-3,,scartata,,,A 6/6 · B 4/6; regola 17 (contro la capolista)
